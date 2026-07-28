@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="Controller.DeleteController"
+      alignment="CENTER" style="-fx-padding:20;">
+
+    <Label text="Delete Manuscripts"
+           style="-fx-font-size:18px; -fx-font-weight:bold;"/>
+
+    <HBox spacing="10">
+        <TextField fx:id="searchField" promptText="Search..."/>
+        <Button text="Search" onAction="#handleSearch"/>
+    </HBox>
+
+    <TableView fx:id="table" prefHeight="400">
+
+        <columns>
+            <TableColumn fx:id="colId" text="ID"/>
+            <TableColumn fx:id="colTitle" text="Title"/>
+            <TableColumn fx:id="colAuthor" text="Author"/>
+            <TableColumn fx:id="colYear" text="Year"/>
+            <TableColumn fx:id="colCategory" text="Category"/>
+            <TableColumn fx:id="colConcept" text="Concept"/>
+            <TableColumn fx:id="colLocation" text="Location"/>
+            <TableColumn fx:id="colDescription" text="Description"/>
+        </columns>
+
+    </TableView>
+
+    <Button text="Delete Selected" onAction="#handleDelete"/>
+
+</VBox>

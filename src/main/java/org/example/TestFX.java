@@ -1,0 +1,25 @@
+package org.example;
+
+import javafx.application.Application;
+import javafx.scene.Scene;
+import javafx.scene.control.Label;
+import javafx.stage.Stage;
+
+public class TestFX extends Application {
+
+    @Override
+    public void start(Stage stage) {
+        System.out.println("START METHOD CALLED"); // DEBUG
+
+        Label label = new Label("JavaFX is Working!");
+        Scene scene = new Scene(label, 400, 200);
+
+        stage.setTitle("Test Window");
+        stage.setScene(scene);
+        stage.show(); //  THIS IS IMPORTANT
+    }
+
+    public static void main(String[] args) {
+        launch();
+    }
+}

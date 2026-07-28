@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="Controller.LoginController"
+            style="-fx-background-color: linear-gradient(to bottom, #2c3e50, #ecf0f1);">
+
+    <VBox spacing="15" alignment="CENTER"
+          style="-fx-background-color:white;
+                 -fx-padding:30;
+                 -fx-background-radius:10;
+                 -fx-effect:dropshadow(gaussian, rgba(0,0,0,0.3), 10,0,0,5);"
+          maxWidth="300">
+
+        <Label text="Admin Login"
+               style="-fx-font-size:20px; -fx-font-weight:bold;"/>
+
+        <TextField fx:id="usernameField"
+                   promptText="Username"
+                   style="-fx-pref-width:250;"/>
+
+        <PasswordField fx:id="passwordField"
+                       promptText="Password"
+                       style="-fx-pref-width:250;"/>
+
+        <Button text="Login"
+                onAction="#handleAdminLogin"
+                style="-fx-background-color:#3498db; -fx-text-fill:white; -fx-pref-width:200;"/>
+
+        <Button text="Continue as Visitor"
+                onAction="#handleVisitor"
+                style="-fx-background-color:#2ecc71; -fx-text-fill:white; -fx-pref-width:200;"/>
+
+    </VBox>
+
+</StackPane>
